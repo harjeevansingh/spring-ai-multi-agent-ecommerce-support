@@ -1,0 +1,91 @@
+# ==========================================
+# Java / Maven build output
+# ==========================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper - keep these files tracked
+# .mvn/wrapper/
+# mvnw
+# mvnw.cmd
+
+# ==========================================
+# IDEs
+# ==========================================
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.project
+.classpath
+.settings/
+
+# ==========================================
+# Local databases / runtime data
+# ==========================================
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+
+# ==========================================
+# Secrets and local configuration
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+application-local.yml
+application-local.yaml
+application-local.properties
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ==========================================
+# OS generated files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Java tooling
+# ==========================================
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# ==========================================
+# Node / frontend tooling (if applicable)
+# ==========================================
+node_modules/
+dist/
+build/
+.npm/
